@@ -1,0 +1,9 @@
+{
+    "API_KEY": "82B173BB9674D07AC6DC11BB490122",
+    "MERCHANT_ID": "SG3749",
+    "PAYMENT_PAGE_CLIENT_ID": "hdfcmaster",
+    "BASE_URL": "https://smartgatewayuat.hdfcbank.com",
+    "ENABLE_LOGGING": true,
+    "LOGGING_PATH": "./logs/PaymentHandler.log",
+    "RESPONSE_KEY": "992D53F297E4FB7A9EB4404B5E9FEF"
+}
